@@ -1,0 +1,11 @@
+{
+  "name":"starlight-acres",
+  "version":"1.0.0",
+  "private":true,
+  "scripts":{
+    "build":"node build.cjs",
+    "test":"node build.cjs --test && node verify.cjs && node playtest.cjs && node build.cjs && node playtest.cjs prod"
+  },
+  "dependencies":{"three":"0.170.0"},
+  "devDependencies":{"esbuild":"0.24.2","playwright-core":"1.49.1"}
+}

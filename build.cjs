@@ -1,0 +1,7 @@
+const esbuild=require('esbuild'),fs=require('fs'),path=require('path')
+const result=esbuild.buildSync({entryPoints:['src/main.js'],bundle:true,minify:true,legalComments:'none',write:false,format:'iife',target:'es2020',define:{'__TEST__':process.argv.includes('--test')?'true':'false'}})
+const js=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script')
+const read=p=>fs.readFileSync(p,'utf8')
+const doc=read('src/index.html').replace('/*css*/',()=>read('src/style.css')).replace('/*js*/',()=>'/*! Three.js\n'+read('node_modules/three/LICENSE')+' */\n'+js)
+fs.writeFileSync(process.argv.includes('--test')?'test.html':'Starlight-Acres.html',doc)
+console.log('HTML',doc.length)

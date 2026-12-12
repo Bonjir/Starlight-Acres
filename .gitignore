@@ -1,0 +1,10 @@
+node_modules/
+test.html
+/*.png
+*.log
+.env*
+.ssh/
+*.key
+*.pem
+.DS_Store
+Thumbs.db

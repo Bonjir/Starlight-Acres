@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>一亩星光 · Starlight Acres</title>
+<style>/*css*/</style></head>
+<body>
+<canvas id="sky"></canvas><canvas id="play" aria-label="一亩星光，点击地面行走，点击地块劳作"></canvas>
+<div id="hud">
+ <section id="clock" class="paper"><div id="time"><i id="weather"></i><span id="day"></span><span id="hours"></span></div>
+ <div id="power"><i id="bolt"></i><div id="bar"><b></b></div><strong id="energy"></strong></div></section>
+ <div id="utility"><div class="paper" id="wallet"></div><button id="map" class="disc" title="星球地图 (M)"></button><button id="audio" class="disc" title="声音 (V)"></button><button id="menu" class="disc" title="菜单和玩法 (Esc)"></button></div>
+ <div id="tip"></div>
+ <div id="float"></div>
+ <div id="notice" role="status"></div>
+ <div id="context"><button id="action"></button><button id="rotate">旋转 R</button><button id="cancel">取消</button></div>
+ <div id="dock"><div id="tools"></div><button id="bag" title="背包 (B)"></button></div>
+ <button id="snooze" class="disc" title="睡到明早 (Z)"></button>
+ <div id="joy"><i></i></div>
+</div>
+<div id="shade" hidden><div id="panel" role="dialog" aria-modal="true"></div></div>
+<div id="loading">一亩星光　✦　正在唤醒小星球…</div>
+<script>window.addEventListener('error',function(e){let l=document.getElementById('loading');if(l&&!l.hidden)l.textContent='启动失败　'+e.message})</script>
+<script>/*js*/</script>
+</body></html>
